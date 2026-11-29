@@ -1,0 +1,13 @@
+#Ignore python cache
+__pycache__/
+*.py[cod]
+
+#Ignore enviroment files
+.env
+.venv/
+
+#Ignore node modules
+node_modules/
+
+#Ignore log files
+*.log
